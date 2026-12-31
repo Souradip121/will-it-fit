@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.tested
+results.json
+*.db
+*.sqlite3
+audit.jsonl
+.venv/
